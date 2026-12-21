@@ -1,0 +1,1 @@
+{"name":"koala-local","owner":{"name":"deeone"},"plugins":[{"name":"koala-handoff","source":"./","description":"koala-rust memory handoffs"}]}
